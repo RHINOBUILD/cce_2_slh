@@ -1107,7 +1107,11 @@
         <div class="cards">${recommended.map(courseCard).join('')}</div>` : ''}
 
       ${done.length ? `<div class="section-title"><h2>Terminados</h2><a class="small" href="#/constancias">Ver constancias</a></div>
-        <div class="done-list">${done.map(c => `<a href="#/constancia/${encodeURIComponent(c.certificate)}"><i class="fa-solid fa-award"></i>${esc(c.title)}</a>`).join('')}</div>` : ''}`;
+        <div class="done-list">${done.map(c => `<a href="#/constancia/${encodeURIComponent(c.certificate)}"><i class="fa-solid fa-award"></i>${esc(c.title)}</a>`).join('')}</div>` : ''}
+
+      <div class="section-title"><h2>Extras: aprende jugando</h2></div>
+      <p class="small muted" style="margin:-.4rem 0 1rem">Juegos de práctica. No cuentan para tus cursos ni generan constancia.</p>
+      <div class="extra-grid" style="margin-top:0">${$('#extras .extra-grid').innerHTML}</div>`;
   }
 
   /* ============ Catálogo ============ */
