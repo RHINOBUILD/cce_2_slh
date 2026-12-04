@@ -144,6 +144,14 @@
     .features{display:grid;gap:2rem;margin-top:2.5rem}
     .features h3{font-family:var(--serif);font-size:1.2rem;font-weight:600;margin-bottom:.4rem}
     .features p{color:var(--muted)}
+    .extras{padding-top:0}
+    .extra-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1.6rem}
+    .extra-card{display:grid;grid-template-columns:3rem 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:1.4rem;text-decoration:none;color:var(--text);box-shadow:var(--shadow)}
+    .extra-card:hover{border-color:var(--sky)}
+    .extra-card>i{width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;background:var(--sky-soft);color:var(--blue);font-size:1.25rem}
+    .extra-card strong{display:block;color:var(--ink);font-size:1.05rem}
+    .extra-card span{display:block;color:var(--muted);font-size:.92rem;margin-top:.2rem}
+    .extra-card em{display:block;color:var(--blue);font-style:normal;font-weight:700;font-size:.88rem;margin-top:.7rem}
     .verify-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .verify-band .wrap{display:grid;gap:1.5rem;padding-top:2.5rem;padding-bottom:2.5rem;align-items:center}
     .verify-form{display:flex;gap:.6rem}
@@ -619,6 +627,7 @@
             <div class="actions">
               <button class="btn btn-light" data-action="open-login"><i class="fa-solid fa-id-card"></i> Ingresar con mi número de empleado</button>
               <a class="btn btn-ghost" href="#como-funciona">Cómo funciona</a>
+              <a class="btn btn-ghost" href="#extras"><i class="fa-solid fa-gamepad"></i> Extras</a>
             </div>
           </div>
           <aside class="route" aria-labelledby="route-title">
@@ -650,6 +659,23 @@
             <div><h3>Asignación automática</h3><p>Los cursos obligatorios y los de tu área aparecen solos, con fecha límite cuando aplica.</p></div>
             <div><h3>Avance guardado</h3><p>Continúa desde cualquier equipo: tu avance y tus calificaciones se registran en tu expediente.</p></div>
             <div><h3>Constancias verificables</h3><p>Cada constancia incluye un código que cualquier persona puede validar en esta página.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section extras" id="extras">
+        <div class="wrap">
+          <h2 class="title">Extras: aprende jugando</h2>
+          <p class="intro">Juegos de práctica. No cuentan para tus cursos ni generan constancia.</p>
+          <div class="extra-grid">
+            <a class="extra-card" href="https://rhinobuild.github.io/Juego_calidad_slh/rpbi/" target="_blank" rel="noopener">
+              <i class="fa-solid fa-biohazard" aria-hidden="true"></i>
+              <div><strong>Guardia RPBI</strong><span>Recorre el hospital en 3D y clasifica cada residuo.</span><em>Jugar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></em></div>
+            </a>
+            <a class="extra-card" href="https://rhinobuild.github.io/Juego_calidad_slh/" target="_blank" rel="noopener">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <div><strong>Encuentra el riesgo</strong><span>Detecta riesgos para la seguridad del paciente en cuatro escenarios.</span><em>Jugar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></em></div>
+            </a>
           </div>
         </div>
       </section>
@@ -1081,7 +1107,11 @@
         <div class="cards">${recommended.map(courseCard).join('')}</div>` : ''}
 
       ${done.length ? `<div class="section-title"><h2>Terminados</h2><a class="small" href="#/constancias">Ver constancias</a></div>
-        <div class="done-list">${done.map(c => `<a href="#/constancia/${encodeURIComponent(c.certificate)}"><i class="fa-solid fa-award"></i>${esc(c.title)}</a>`).join('')}</div>` : ''}`;
+        <div class="done-list">${done.map(c => `<a href="#/constancia/${encodeURIComponent(c.certificate)}"><i class="fa-solid fa-award"></i>${esc(c.title)}</a>`).join('')}</div>` : ''}
+
+      <div class="section-title"><h2>Extras: aprende jugando</h2></div>
+      <p class="small muted" style="margin:-.4rem 0 1rem">Juegos de práctica. No cuentan para tus cursos ni generan constancia.</p>
+      <div class="extra-grid" style="margin-top:0">${$('#extras .extra-grid').innerHTML}</div>`;
   }
 
   /* ============ Catálogo ============ */
