@@ -604,6 +604,80 @@
       .cert-scroll{overflow:visible;padding:0}
       .certificate{width:297mm;height:210mm;aspect-ratio:auto;box-shadow:none;margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
     }
+
+/* ===== CCE 2.0 · Extras: aprende jugando (tarjetas más llamativas) =====
+   Pegar al FINAL del <style> de la página, después de las reglas .extra-card existentes.
+   Paleta institucional: azul marino y azul cielo. */
+
+.extra-grid { gap: 1.4rem !important; }
+
+.extra-card {
+  position: relative;
+  overflow: hidden;
+  display: flex !important;
+  flex-direction: column;
+  gap: 1rem !important;
+  min-height: 230px;
+  padding: 1.6rem !important;
+  border: 0 !important;
+  border-radius: 20px !important;
+  color: #fff !important;
+  background: linear-gradient(135deg, #002B49 0%, #004B87 60%, #0072CE 100%) !important;
+  box-shadow: 0 10px 28px rgba(0, 43, 73, .25) !important;
+  transition: transform .25s, box-shadow .25s;
+}
+.extra-card:nth-child(2) {
+  background: linear-gradient(135deg, #0E3A5C 0%, #0072CE 70%, #4DB3F0 100%) !important;
+}
+
+/* Destellos decorativos */
+.extra-card::before {
+  content: ""; position: absolute; right: -60px; top: -60px;
+  width: 220px; height: 220px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,.22), transparent 70%);
+}
+.extra-card::after {
+  content: ""; position: absolute; right: 20px; bottom: -40px;
+  width: 140px; height: 140px; border-radius: 50%;
+  border: 18px solid rgba(255,255,255,.07);
+}
+
+.extra-card:hover {
+  transform: translateY(-6px) scale(1.015);
+  box-shadow: 0 18px 40px rgba(0, 114, 206, .4) !important;
+}
+
+/* Icono flotante */
+.extra-card > i {
+  width: 3.4rem; height: 3.4rem; display: grid; place-items: center;
+  font-size: 1.6rem; color: #fff !important; border-radius: 16px;
+  background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3);
+  backdrop-filter: blur(4px);
+  animation: xfloat 3s ease-in-out infinite;
+}
+@keyframes xfloat { 50% { transform: translateY(-5px) rotate(-4deg); } }
+
+.extra-card > div { position: relative; z-index: 1; display: flex; flex-direction: column; flex: 1; }
+.extra-card strong { display: block; font-size: 1.35rem; color: #fff !important; font-family: var(--serif); margin-bottom: .25rem; }
+.extra-card span { color: rgba(255,255,255,.88) !important; line-height: 1.5; margin-bottom: 1rem; }
+
+/* Botón "Jugar" tipo píldora */
+.extra-card em {
+  display: inline-flex; align-items: center; gap: .5rem;
+  margin-top: auto !important; align-self: flex-start;
+  padding: .6rem 1.2rem; border-radius: 999px;
+  background: #fff; color: #002B49 !important;
+  font-style: normal; font-weight: 800;
+  box-shadow: 0 4px 12px rgba(0,0,0,.2);
+  transition: gap .2s, background .2s;
+}
+.extra-card:hover em { gap: .9rem; background: #E6F1FB; }
+
+@media (prefers-reduced-motion: reduce) {
+  .extra-card > i { animation: none; }
+  .extra-card { transition: none; }
+}
+
   </style>
 </head>
 <body>
