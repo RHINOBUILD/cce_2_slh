@@ -60,7 +60,7 @@ var CCE_INGLES = [
     "horas": 0.5,
     "obligatorio": false,
     "descripcion": "Saludar, pedir datos, manejar números y fechas, y orientar a un visitante que habla inglés.",
-    "orden": 400,
+    "orden": 550,
     "lecciones": [
       {
         "tipo": "video",
@@ -859,7 +859,7 @@ var CCE_INGLES = [
     "horas": 0.5,
     "obligatorio": false,
     "descripcion": "Registrar al paciente, hablar de seguro y pagos, y manejar la sala de espera en inglés.",
-    "orden": 410,
+    "orden": 560,
     "lecciones": [
       {
         "tipo": "video",
@@ -1658,7 +1658,7 @@ var CCE_INGLES = [
     "horas": 0.5,
     "obligatorio": false,
     "descripcion": "Preguntar por síntomas, dolor, alergias y antecedentes, y explicar procedimientos sencillos en inglés.",
-    "orden": 420,
+    "orden": 570,
     "lecciones": [
       {
         "tipo": "video",
@@ -2457,7 +2457,7 @@ var CCE_INGLES = [
     "horas": 0.5,
     "obligatorio": false,
     "descripcion": "Primer contacto, preguntas rápidas y traslado de un paciente que habla inglés.",
-    "orden": 430,
+    "orden": 580,
     "lecciones": [
       {
         "tipo": "video",
@@ -3261,7 +3261,7 @@ var CCE_INGLES = [
     "horas": 0.5,
     "obligatorio": false,
     "descripcion": "Contestar llamadas, agendar citas y responder con empatía a una inconformidad en inglés.",
-    "orden": 440,
+    "orden": 590,
     "lecciones": [
       {
         "tipo": "video",
