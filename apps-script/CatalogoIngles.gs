@@ -260,6 +260,22 @@ var CCE_INGLES = [
           {
             "nombre": "Guía rápida (PDF)",
             "url": "materiales/ingles-basico-guia-rapida.pdf"
+          },
+          {
+            "nombre": "Cuaderno de práctica (PDF)",
+            "url": "materiales/ingles-basico-cuaderno.pdf"
+          },
+          {
+            "nombre": "Audio de repaso (MP3)",
+            "url": "materiales/ingles-basico-audio-de-repaso.mp3"
+          },
+          {
+            "nombre": "Tarjetas para recortar (PDF)",
+            "url": "materiales/ingles-basico-tarjetas.pdf"
+          },
+          {
+            "nombre": "Frases para tu puesto (PDF)",
+            "url": "materiales/ingles-basico-frases-para-el-puesto.pdf"
           }
         ]
       },
@@ -461,6 +477,22 @@ var CCE_INGLES = [
           {
             "nombre": "Guía rápida (PDF)",
             "url": "materiales/ingles-basico-guia-rapida.pdf"
+          },
+          {
+            "nombre": "Cuaderno de práctica (PDF)",
+            "url": "materiales/ingles-basico-cuaderno.pdf"
+          },
+          {
+            "nombre": "Audio de repaso (MP3)",
+            "url": "materiales/ingles-basico-audio-de-repaso.mp3"
+          },
+          {
+            "nombre": "Tarjetas para recortar (PDF)",
+            "url": "materiales/ingles-basico-tarjetas.pdf"
+          },
+          {
+            "nombre": "Frases para tu puesto (PDF)",
+            "url": "materiales/ingles-basico-frases-para-el-puesto.pdf"
           }
         ]
       },
@@ -662,6 +694,22 @@ var CCE_INGLES = [
           {
             "nombre": "Guía rápida (PDF)",
             "url": "materiales/ingles-basico-guia-rapida.pdf"
+          },
+          {
+            "nombre": "Cuaderno de práctica (PDF)",
+            "url": "materiales/ingles-basico-cuaderno.pdf"
+          },
+          {
+            "nombre": "Audio de repaso (MP3)",
+            "url": "materiales/ingles-basico-audio-de-repaso.mp3"
+          },
+          {
+            "nombre": "Tarjetas para recortar (PDF)",
+            "url": "materiales/ingles-basico-tarjetas.pdf"
+          },
+          {
+            "nombre": "Frases para tu puesto (PDF)",
+            "url": "materiales/ingles-basico-frases-para-el-puesto.pdf"
           }
         ]
       },
@@ -1059,6 +1107,22 @@ var CCE_INGLES = [
           {
             "nombre": "Guía rápida (PDF)",
             "url": "materiales/ingles-admision-guia-rapida.pdf"
+          },
+          {
+            "nombre": "Cuaderno de práctica (PDF)",
+            "url": "materiales/ingles-admision-cuaderno.pdf"
+          },
+          {
+            "nombre": "Audio de repaso (MP3)",
+            "url": "materiales/ingles-admision-audio-de-repaso.mp3"
+          },
+          {
+            "nombre": "Tarjetas para recortar (PDF)",
+            "url": "materiales/ingles-admision-tarjetas.pdf"
+          },
+          {
+            "nombre": "Frases para tu puesto (PDF)",
+            "url": "materiales/ingles-admision-frases-para-el-puesto.pdf"
           }
         ]
       },
@@ -1260,6 +1324,22 @@ var CCE_INGLES = [
           {
             "nombre": "Guía rápida (PDF)",
             "url": "materiales/ingles-admision-guia-rapida.pdf"
+          },
+          {
+            "nombre": "Cuaderno de práctica (PDF)",
+            "url": "materiales/ingles-admision-cuaderno.pdf"
+          },
+          {
+            "nombre": "Audio de repaso (MP3)",
+            "url": "materiales/ingles-admision-audio-de-repaso.mp3"
+          },
+          {
+            "nombre": "Tarjetas para recortar (PDF)",
+            "url": "materiales/ingles-admision-tarjetas.pdf"
+          },
+          {
+            "nombre": "Frases para tu puesto (PDF)",
+            "url": "materiales/ingles-admision-frases-para-el-puesto.pdf"
           }
         ]
       },
@@ -1461,6 +1541,22 @@ var CCE_INGLES = [
           {
             "nombre": "Guía rápida (PDF)",
             "url": "materiales/ingles-admision-guia-rapida.pdf"
+          },
+          {
+            "nombre": "Cuaderno de práctica (PDF)",
+            "url": "materiales/ingles-admision-cuaderno.pdf"
+          },
+          {
+            "nombre": "Audio de repaso (MP3)",
+            "url": "materiales/ingles-admision-audio-de-repaso.mp3"
+          },
+          {
+            "nombre": "Tarjetas para recortar (PDF)",
+            "url": "materiales/ingles-admision-tarjetas.pdf"
+          },
+          {
+            "nombre": "Frases para tu puesto (PDF)",
+            "url": "materiales/ingles-admision-frases-para-el-puesto.pdf"
           }
         ]
       },
@@ -3461,6 +3557,22 @@ var CCE_INGLES = [
           {
             "nombre": "Guía rápida (PDF)",
             "url": "materiales/ingles-telefono-trato-guia-rapida.pdf"
+          },
+          {
+            "nombre": "Cuaderno de práctica (PDF)",
+            "url": "materiales/ingles-telefono-trato-cuaderno.pdf"
+          },
+          {
+            "nombre": "Audio de repaso (MP3)",
+            "url": "materiales/ingles-telefono-trato-audio-de-repaso.mp3"
+          },
+          {
+            "nombre": "Tarjetas para recortar (PDF)",
+            "url": "materiales/ingles-telefono-trato-tarjetas.pdf"
+          },
+          {
+            "nombre": "Frases para tu puesto (PDF)",
+            "url": "materiales/ingles-telefono-trato-frases-para-el-puesto.pdf"
           }
         ]
       },
@@ -3682,6 +3794,22 @@ var CCE_INGLES = [
           {
             "nombre": "Guía rápida (PDF)",
             "url": "materiales/ingles-telefono-trato-guia-rapida.pdf"
+          },
+          {
+            "nombre": "Cuaderno de práctica (PDF)",
+            "url": "materiales/ingles-telefono-trato-cuaderno.pdf"
+          },
+          {
+            "nombre": "Audio de repaso (MP3)",
+            "url": "materiales/ingles-telefono-trato-audio-de-repaso.mp3"
+          },
+          {
+            "nombre": "Tarjetas para recortar (PDF)",
+            "url": "materiales/ingles-telefono-trato-tarjetas.pdf"
+          },
+          {
+            "nombre": "Frases para tu puesto (PDF)",
+            "url": "materiales/ingles-telefono-trato-frases-para-el-puesto.pdf"
           }
         ]
       },
@@ -3893,6 +4021,22 @@ var CCE_INGLES = [
           {
             "nombre": "Guía rápida (PDF)",
             "url": "materiales/ingles-telefono-trato-guia-rapida.pdf"
+          },
+          {
+            "nombre": "Cuaderno de práctica (PDF)",
+            "url": "materiales/ingles-telefono-trato-cuaderno.pdf"
+          },
+          {
+            "nombre": "Audio de repaso (MP3)",
+            "url": "materiales/ingles-telefono-trato-audio-de-repaso.mp3"
+          },
+          {
+            "nombre": "Tarjetas para recortar (PDF)",
+            "url": "materiales/ingles-telefono-trato-tarjetas.pdf"
+          },
+          {
+            "nombre": "Frases para tu puesto (PDF)",
+            "url": "materiales/ingles-telefono-trato-frases-para-el-puesto.pdf"
           }
         ]
       },
