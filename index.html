@@ -740,7 +740,7 @@
       <section class="section extras" id="extras">
         <div class="wrap">
           <h2 class="title">Extras: aprende jugando</h2>
-          <p class="intro">Juegos de práctica. No cuentan para tus cursos ni generan constancia.</p>
+          <p class="intro">Juegos y práctica de inglés. No cuentan para tus cursos ni generan constancia.</p>
           <div class="extra-grid">
             <a class="extra-card" href="https://rhinobuild.github.io/Juego_calidad_slh/rpbi/" target="_blank" rel="noopener">
               <i class="fa-solid fa-biohazard" aria-hidden="true"></i>
@@ -757,6 +757,10 @@
             <a class="extra-card" href="https://rhinobuild.github.io/Juego_calidad_slh/codigos-3d/" target="_blank" rel="noopener">
               <i class="fa-solid fa-person-running" aria-hidden="true"></i>
               <div><strong>Guardia en primera persona</strong><span>Camina por el hospital en 3D y responde a los 14 códigos de seguridad de tu sede.</span><em>Jugar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></em></div>
+            </a>
+            <a class="extra-card" href="https://rhinobuild.github.io/aprende-hablando/" target="_blank" rel="noopener">
+              <i class="fa-solid fa-comments" aria-hidden="true"></i>
+              <div><strong>Practica tu inglés</strong><span>Platica por voz con una tutora virtual que te corrige. Pide tu código de acceso a Capital Humano.</span><em>Practicar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></em></div>
             </a>
           </div>
         </div>
@@ -1192,7 +1196,7 @@
         <div class="done-list">${done.map(c => `<a href="#/constancia/${encodeURIComponent(c.certificate)}"><i class="fa-solid fa-award"></i>${esc(c.title)}</a>`).join('')}</div>` : ''}
 
       <div class="section-title"><h2>Extras: aprende jugando</h2></div>
-      <p class="small muted" style="margin:-.4rem 0 1rem">Juegos de práctica. No cuentan para tus cursos ni generan constancia.</p>
+      <p class="small muted" style="margin:-.4rem 0 1rem">Juegos y práctica de inglés. No cuentan para tus cursos ni generan constancia.</p>
       <div class="extra-grid" style="margin-top:0">${$('#extras .extra-grid').innerHTML}</div>`;
   }
 
