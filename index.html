@@ -764,7 +764,7 @@
               <li><i class="fa-solid fa-award" aria-hidden="true"></i>Evaluación y constancia verificable</li>
             </ul>
             <button class="btn btn-primary" data-action="open-login">Ingresar y tomar un curso</button>
-            <p class="tiny muted">Son optativos y no necesitas saber inglés. Búscalos en Catálogo, área Inglés.</p>
+            <p class="tiny muted">Son optativos y no necesitas saber inglés. Búscalos en Catálogo, área Inglés, o elige la ruta de tu puesto en Rutas de aprendizaje.</p>
           </div>
           <ol>
             <li><strong>Inglés básico para el hospital</strong><span>Saludos, números, fechas e indicaciones para llegar.</span><q lang="en">How can I help you?</q></li>
@@ -1189,7 +1189,9 @@
     const assigned = sortAssigned(data.courses.filter(c => c.assigned));
     const pendingAssigned = assigned.filter(c => c.status !== 'APROBADO');
     const inProgress = data.courses.filter(c => c.status === 'EN_CURSO' || c.status === 'EVALUACION').sort((a, b) => b.progress - a.progress);
-    let myRoutes = data.routes.filter(r => r.assigned || r.status !== 'PENDIENTE'), suggestedRoutes = false;
+    // Inglés básico está en todas las rutas de inglés: por sí solo no cuenta como haber empezado una.
+    const routeStarted = r => !r.id.startsWith('ingles-') || r.courseIds.some(id => id !== 'ingles-basico' && (data.courses.find(c => c.id === id) || {}).status !== 'PENDIENTE');
+    let myRoutes = data.routes.filter(r => r.assigned || (r.status !== 'PENDIENTE' && routeStarted(r))), suggestedRoutes = false;
     if (!myRoutes.length) { myRoutes = data.routes.filter(r => r.courseIds.some(id => (data.courses.find(c => c.id === id) || {}).assigned)).slice(0, 2); suggestedRoutes = true; }
     const recommended = (data.recommended || []).map(id => data.courses.find(c => c.id === id)).filter(Boolean).slice(0, 3);
     const done = data.courses.filter(c => c.status === 'APROBADO');
