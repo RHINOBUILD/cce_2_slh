@@ -681,6 +681,7 @@
     .english{background:#fff;border-block:1px solid #D5DEE6;padding:4rem 0;scroll-margin-top:72px}
   .english .wrap{display:grid;gap:2.2rem}
   .english ul,.english ol{list-style:none;margin:0;padding:0}
+  .eng-video{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r-lg);background:#002B49;display:block}
   .english ul{display:grid;gap:.6rem;margin:1.3rem 0 1.5rem}
   .english ul li{display:flex;gap:.7rem;align-items:baseline}
   .english+.extras{padding-top:4rem}
@@ -692,7 +693,7 @@
   .english ol span{color:#5B6B7B;font-size:.95rem}
   .english q{font-family:"Source Serif 4",Georgia,serif;font-size:1.3rem;font-weight:600;color:#004B87;margin-top:.3rem;quotes:"“" "”"}
   @media(max-width:899px){.english ol span{display:none}.english ol li{padding:.85rem 0}.english q{font-size:1.15rem;margin-top:0}}
-  @media(min-width:900px){.english .wrap{gap:2.6rem}.english ol{display:grid;grid-template-columns:repeat(3,1fr);column-gap:2.5rem}.english ol li{align-content:start}.english ol li:last-child{border-bottom:0}}
+  @media(min-width:900px){.english .wrap{grid-template-columns:1fr 1fr;gap:2.6rem 4rem;align-items:center}.english ol{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);column-gap:2.5rem}.english ol li{align-content:start}.english ol li:last-child{border-bottom:0}}
 </style>
 </head>
 <body>
@@ -766,6 +767,7 @@
             <button class="btn btn-primary" data-action="open-login">Ingresar y tomar un curso</button>
             <p class="tiny muted">No necesitas saber inglés. Si tu área tiene una ruta asignada, la verás en tu inicio; los demás cursos son optativos. Búscalos en Catálogo, área Inglés, o elige la ruta de tu puesto en Rutas de aprendizaje.</p>
           </div>
+          <video class="eng-video" controls playsinline preload="none" poster="assets/ingles-presentacion.jpg" width="1920" height="1080" aria-label="Video de presentación de los cursos de inglés, un minuto"><source src="ingles-presentacion.mp4" type="video/mp4"></video>
           <ol>
             <li><strong>Inglés básico para el hospital</strong><span>Saludos, números, fechas e indicaciones para llegar.</span><q lang="en">How can I help you?</q></li>
             <li><strong>Inglés para recepción y admisión</strong><span>Registro, seguro, pagos y sala de espera.</span><q lang="en">Do you have an appointment?</q></li>
